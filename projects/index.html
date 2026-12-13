@@ -1,126 +1,151 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="keywords"
-      content="Sadik Al Jarif, portfolio, projects, Data Science, Machine Learning, Deep Learning, LLMs, NLP, Computer Vision, Cybersecurity"
-    />
-    <meta
-      name="description"
-      content="Explore the professional project portfolio of Sadik Al Jarif — AI/ML Engineer and Cybersecurity Practitioner."
-    />
-    <!-- Open Graph / Social Sharing -->
-    <meta property="og:title" content="Projects | Sadik Al Jarif" />
-    <meta
-      property="og:description"
-      content="Explore 22+ production-grade AI/ML and cybersecurity projects by Sadik Al Jarif."
-    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eaf7f8" />
+    <meta name="description" content="Selected AI/ML, deep learning, software, and cybersecurity projects by Sadik Al Jarif." />
+    <meta property="og:title" content="Projects — Sadik Al Jarif" />
+    <meta property="og:description" content="A project archive across machine learning, language models, computer vision, and cybersecurity." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jarif87.github.io/projects/" />
-    <meta
-      property="og:image"
-      content="https://jarif87.github.io/assets/images/image.JPG"
-    />
-    <meta name="twitter:card" content="summary_large_image" />
-    <title>Projects | Sadik Al Jarif</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-
-    <link rel="stylesheet" href="./style.css" />
-    <link
-      id="favicon"
-      rel="shortcut icon"
-      href="/assets/images/favicon.jpg"
-      type="image/x-png"
-    />
-    <base target="_blank" />
-    <base target="_blank" />
+    <meta property="og:image" content="https://jarif87.github.io/assets/images/profile-original.webp" />
+    <title>Projects — Sadik Al Jarif</title>
+    <link rel="icon" href="../assets/images/profile-original.webp" type="image/webp" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <script src="../assets/js/site.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js" defer></script>
+    <script src="../assets/js/contact.js" defer></script>
+    <script src="../assets/js/portfolio-data.js" defer></script>
+    <script src="./script.js" defer></script>
   </head>
   <body>
-    <header class="header">
-      <a href="/" class="logo">
-        <span>Sadik Al Jarif</span>
-      </a>
-      <div id="menu" class="fas fa-bars" aria-label="Toggle menu"></div>
-      <nav class="navbar">
-        <ul>
-          <li><a href="/#home">Home</a></li>
-          <li><a href="/#about">About</a></li>
-          <li><a href="/#skills">Skills</a></li>
-          <li><a href="/#education">Education</a></li>
-          <li><a href="/#work" class="active">Work</a></li>
-          <li><a href="/#experience">Experience</a></li>
-          <li><a href="/#contact">Contact</a></li>
-        </ul>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="../index.html#home" aria-label="Sadik Al Jarif home"><img class="brand-avatar" src="../assets/images/profile-original.webp" alt="Portrait of Sadik Al Jarif" width="44" height="44" /><span class="brand-copy"><strong>Sadik Al Jarif</strong><small>AI ENGINEERING · SECURITY</small></span></a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="../index.html#home">Home</a><a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#education">Education</a><a href="../experience/index.html">Experience</a><a class="is-active" href="./index.html" aria-current="page">Projects</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <main class="work" id="work">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-subtitle">Portfolio</p>
-          <h2 class="heading">Featured <span>Projects</span></h2>
-          <p class="section-desc">
-            Production-grade AI/ML systems and cybersecurity tools. Filter by
-            category below.
-          </p>
+    <main id="main" class="page-shell route-main project-archive">
+      <section class="route-hero surface-panel" aria-labelledby="projects-page-title">
+        <p class="eyebrow">WORK / PROJECT ARCHIVE</p>
+        <h1 class="route-title" id="projects-page-title">Selected <span>projects.</span></h1>
+        <p class="route-lead" data-text-slot="projects-page-intro" data-min-chars="110" data-max-chars="130">A curated archive of applied work across machine learning, language models, computer vision, software, and cybersecurity.</p>
+        <div class="route-meta"><span class="meta-pill">REPOSITORY-LINKED WORK</span><span class="meta-pill">AI / ML · SOFTWARE</span><span class="meta-pill">CYBERSECURITY</span></div>
+      </section>
+
+      <section class="archive-controls" aria-label="Filter and search projects">
+        <div class="filter-row" id="projectFilters" role="group" aria-label="Filter projects by discipline">
+          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button class="filter-chip" type="button" data-filter="AI & ML" aria-pressed="false">AI & ML</button>
+          <button class="filter-chip" type="button" data-filter="Cybersecurity" aria-pressed="false">Cybersecurity</button>
+          <button class="filter-chip" type="button" data-filter="NLP & LLMs" aria-pressed="false">NLP & LLMs</button>
+          <button class="filter-chip" type="button" data-filter="Computer Vision" aria-pressed="false">Computer Vision</button>
         </div>
+        <label class="project-search"><span class="search-label">SEARCH PROJECTS</span><input id="projectSearch" type="search" placeholder="Search by name, topic, or technology" autocomplete="off" /><span class="search-shortcut" aria-hidden="true">/</span></label>
+      </section>
 
-        <div
-          id="filters"
-          class="button-group"
-          role="group"
-          aria-label="Project filters"
-        ></div>
+      <section aria-label="Project results">
+        <div class="archive-status"><span id="resultCount" aria-live="polite">Browse the project collection</span><span>OPEN A PROJECT TO VIEW ITS SOURCE</span></div>
+        <div class="project-grid archive-grid" id="projectArchiveGrid" aria-live="polite"></div>
+        <div class="empty-state surface-panel" id="projectEmptyState" hidden><strong>No matching projects.</strong><span>Try another keyword or select a different discipline.</span></div>
+      </section>
 
-        <div class="box-container"></div>
-
-        <div class="empty-state" style="display: none">
-          <i class="fas fa-folder-open"></i>
-          <p>No projects found in this category.</p>
+      <div class="archive-back"><a class="button button-secondary" href="../index.html#work"> Back to home</a></div>
+      <section class="contact-section contact-section--route" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel surface-panel">
+          <div class="contact-copy">
+            <p class="eyebrow">START A CONVERSATION</p>
+            <h2 class="section-title" id="contact-title">Let's build <span>meaningful work.</span></h2>
+            <p>For project enquiries, collaborations, or technical discussions, send a note using the form or contact me directly by email.</p>
+            <a class="contact-email" href="mailto:sadikaljarif05@gmail.com">
+              <span class="contact-email__label">DIRECT EMAIL</span>
+              <strong>sadikaljarif05@gmail.com</strong>
+              <span class="contact-email__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="contact-socials" aria-label="Other contact channels">
+              <a href="https://www.linkedin.com/in/sadikaljarif/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/jarif87" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://x.com/jarif84112354" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="contact-form__heading">
+              <div>
+                <span class="contact-form__eyebrow">MESSAGE FORM</span>
+                <h3>Send a message</h3>
+              </div>
+              <img class="contact-form__mark" src="../assets/images/profile-original.webp" alt="" width="42" height="42" loading="lazy" />
+            </div>
+            <div class="contact-form__fields">
+              <label class="contact-field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" maxlength="80" placeholder="Your name" required />
+              </label>
+              <label class="contact-field">
+                <span>Email address</span>
+                <input type="email" name="email" autocomplete="email" maxlength="120" placeholder="you@example.com" required />
+              </label>
+              <label class="contact-field contact-field--full">
+                <span>Phone <small>Optional</small></span>
+                <input type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="Your phone number" />
+              </label>
+              <label class="contact-field contact-field--full">
+                <span>Message</span>
+                <textarea name="message" rows="5" maxlength="3000" placeholder="Tell me a little about your project or enquiry…" required></textarea>
+              </label>
+            </div>
+            <div class="contact-form__footer">
+              <p class="contact-status" id="contactStatus" role="status" aria-live="polite">Complete the required fields and send your enquiry.</p>
+              <button class="button button-primary contact-submit" type="submit"><span>Send message</span><span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
         </div>
-
-        <div class="backbtn">
-          <a href="/" class="btn btn-secondary">
-            <i class="fas fa-arrow-left"></i>
-            <span>Back to Home</span>
-          </a>
-        </div>
-      </div>
+      </section>
     </main>
 
-    <footer class="footer">
-      <p>
-        Architected by <strong>Sadik Al Jarif</strong> · From inference to
-        defense.
-      </p>
+    <footer class="site-footer">
+      <div class="page-shell">
+        <div class="footer-feature">
+          <div class="footer-top">
+            <div class="footer-cta">
+              <a class="brand footer-brand" href="../index.html#home" aria-label="Sadik Al Jarif home">
+                <img class="brand-avatar" src="../assets/images/profile-original.webp" alt="Portrait of Sadik Al Jarif" width="52" height="52" loading="lazy" />
+                <span class="brand-copy"><strong>Sadik Al Jarif</strong><small>AI ENGINEERING · SECURITY</small></span>
+              </a>
+              <span class="footer-status"><i aria-hidden="true"></i>OPEN TO PROJECTS &amp; COLLABORATION</span>
+              <h2>Build intelligently.<br /><span>Secure deliberately.</span></h2>
+              <p>Applied AI, dependable software and security-minded engineering for products built to work in the real world.</p>
+              <div class="footer-cta-actions">
+                <a class="footer-mail" href="mailto:sadikaljarif05@gmail.com"><span>sadikaljarif05@gmail.com</span><span aria-hidden="true">↗</span></a>
+                <a class="footer-resume-link" href="https://drive.google.com/drive/folders/1UrKnUnYfnQIq8TFWP9WYlDVE2sPadG0g?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Explore my résumé</span><span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="footer-links-grid">
+              <div class="footer-column">
+                <span class="footer-heading">EXPLORE</span>
+                <a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#education">Education</a><a href="../experience/index.html">Experience</a><a href="../projects/index.html">Projects</a>
+              </div>
+              <div class="footer-column">
+                <span class="footer-heading">CONNECT</span>
+                <a href="mailto:sadikaljarif05@gmail.com">Email</a><a href="https://www.linkedin.com/in/sadikaljarif/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jarif87" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/jarif84112354" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-watermark" aria-hidden="true">SADIK AL JARIF</div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Sadik Al Jarif</span>
+          <span>Intelligent systems · Thoughtful security</span>
+          <a class="footer-top-link" href="#main"><span>Back to top</span><span class="footer-top-arrow" aria-hidden="true">↑</span></a>
+        </div>
+      </div>
     </footer>
-
-    <a
-      href="#work"
-      class="fas fa-angle-up"
-      id="scroll-top"
-      aria-label="Scroll to top"
-    ></a>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="./script.js"></script>
+    <a class="scroll-top" href="#main" aria-label="Scroll to top" data-scroll-top><span aria-hidden="true">↑</span></a>
   </body>
 </html>

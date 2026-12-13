@@ -1,145 +1,77 @@
 # Sadik Al Jarif — Portfolio
 
-Personal portfolio of an **AI/ML Engineer & Cybersecurity Practitioner**. Showcases production-grade systems in deep learning, large language models, agentic AI, computer vision, and offensive security.
+A static portfolio for AI/ML engineering, applied machine learning, software engineering, and cybersecurity.
 
-![Portfolio](assets/images/image.JPG)
+Live site: https://jarif87.github.io
 
----
+## Design system
 
-## Live Site
+- Rounded executive architecture: 8 / 12 / 18 / 24 / 28px radii and full capsule controls.
+- Permanent light-cyan palette with soft white cards and restrained teal accents; no dark mode or theme switch.
+- Responsive CSS Grid and Flexbox layouts, fixed text slots, and aligned two/three-line descriptions.
+- System font stack only. No Google Fonts, icon fonts, UI frameworks, jQuery, animation libraries, or third-party runtime scripts.
+- Skills are rendered from `skills.json`; the shared project archive lives in `assets/js/portfolio-data.js`.
 
-**https://jarif87.github.io**
+## Project structure
 
----
-
-## Sections
-
-| Section        | Description                                                         |
-| -------------- | ------------------------------------------------------------------- |
-| **Home**       | Hero with Typed.js animation and 3D tilt profile image              |
-| **About**      | Professional background in AI/ML, cybersecurity, and MLOps          |
-| **Skills**     | Interactive skill badges rendered from `skills.json` via Shields.io |
-| **Education**  | Academic timeline with institutional branding                       |
-| **Work**       | Featured projects (6 on home, 22+ full archive at `/projects`)      |
-| **Experience** | Professional timeline with roles and dates                          |
-| **Contact**    | EmailJS-powered form with direct social links                       |
-| **Footer**     | 3-column rounded card layout with contact info and quick links      |
-
----
-
-## Project Structure
-
-```
+```text
 .
-├── index.html              # Main portfolio page
-├── 404.html                # Custom error page
-├── skills.json             # Skill categories & badge metadata
-├── README.md
-│
+├── index.html
+├── 404.html
+├── skills.json
 ├── assets/
 │   ├── css/
-│   │   ├── style.css       # Main styles (light cyan theme)
-│   │   └── 404.css         # Error page styles
+│   │   ├── style.css
+│   │   └── 404.css
 │   ├── images/
-│   │   ├── image.JPG       # Hero profile image
-│   │   ├── favicon.jpg     # Default favicon
-│   │   ├── favhand.png     # "Come back" tab state favicon (256×256)
-│   │   └── educat/
-│   │       └── miu.png     # University logo
+│   │   ├── profile-original.webp
+│   │   ├── image.JPG
+│   │   ├── favicon.jpg
+│   │   ├── favhand.png
+│   │   └── educat/miu.png
 │   └── js/
-│       ├── script.js       # Main logic (Typed.js, EmailJS, projects, skills)
-│       └── 404.js          # Error page script
-│
-├── projects/
-│   ├── index.html          # Full project archive with filtering
-│   ├── style.css           # Projects page styles
-│   └── script.js           # Project render & filter logic
-│
-└── experience/
-    └── index.html          # Detailed experience timeline
+│       ├── site.js
+│       ├── portfolio-data.js
+│       ├── script.js
+│       ├── contact.js
+│       └── 404.js
+├── experience/
+│   └── index.html
+└── projects/
+    ├── index.html
+    └── script.js
 ```
 
----
+## Run locally
 
-## Tech Stack
-
-**Frontend**
-
-- HTML5, CSS3, JavaScript (jQuery 3.6)
-- Fonts: [Poppins](https://fonts.google.com/specimen/Poppins), [Nunito](https://fonts.google.com/specimen/Nunito), [Inter](https://fonts.google.com/specimen/Inter), [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk)
-- Icons: [Font Awesome](https://fontawesome.com/) 5.15 / 6.4
-
-**Libraries**
-
-- [Typed.js](https://github.com/mattboldt/typed.js) — hero text cycling
-- [Vanilla Tilt](https://micku7zu.github.io/vanilla-tilt.js/) — 3D card hover effects
-- [ScrollReveal](https://scrollrevealjs.org/) — scroll-triggered entrance animations
-- [EmailJS](https://www.emailjs.com/) — contact form submission without backend
-
-**Data**
-
-- `skills.json` — structured categories with Shields.io badge parameters
-- `projects` array (in `script.js`) — 22+ projects with metadata and GitHub links
-
----
-
-## Local Setup
+`skills.json` is loaded with `fetch()`, so serve the folder over HTTP rather than opening `index.html` directly with `file://`.
 
 ```bash
-# Clone
-git clone https://github.com/jarif87/jarif87.github.io.git
-cd jarif87.github.io
-
-# Serve (required for fetch() to load skills.json properly)
-npx serve .
-# or
 python -m http.server 8080
 ```
 
-Open `http://localhost:8080`.
+Open http://localhost:8080.
 
----
+## Editing content
 
-## Configuration
+- Update skill groups in `skills.json`.
+- Update project titles, summaries, categories, technologies, and source links in `assets/js/portfolio-data.js`.
+- Update education, experience, contact, and profile copy in the relevant HTML page.
+- The project summaries target 110–130 characters and use a fixed three-line slot so the full copy remains readable. Main-page text slots include a small runtime character-budget audit; out-of-range slots are reported in the browser console.
+- Existing dates, organizations, education details, contact links, and project claims were retained from the supplied repository. No new personal claims or dates were added.
 
-### EmailJS (Contact Form)
+## Deployment
 
-Replace the credentials in `assets/js/script.js` with your own from [emailjs.com](https://www.emailjs.com/):
+Commit the contents of this folder to the `main` branch of `jarif87.github.io`. GitHub Pages will serve `index.html`, the nested routes, and the custom `404.html` page.
 
-```javascript
-emailjs.init("YOUR_PUBLIC_KEY");
-emailjs.sendForm("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", form);
-```
 
-### Skills Badges
+## Latest visual revision
+This package uses the permanent Light Cyan Executive theme. The header and page sections share a 1200px container; the theme switch is removed; the brand, hero, footer, and route headers use the original profile portrait in circular crops. Decorative counters are removed and skill labels are static pills. See `DESIGN-SPEC.md` and `CHANGELOG.md`.
 
-Badges are rendered via [Shields.io](https://shields.io/) using data from `skills.json`. If a badge fails to load, verify the `logo` field matches a [Simple Icons](https://simpleicons.org/) slug, or host the SVG locally and update the path.
 
-### Favicon
+### Latest visual correction
+The current build uses the original circular headshot from `assets/images/image.JPG`, restores the original résumé folder link, removes skill count badges, darkens text contrast, and applies fixed-height text slots across cards and metadata. The footer has a redesigned signature panel and larger Back to top controls.
 
-- Default: `favicon.jpg` (shown when tab is active)
-- "Come back" state: `favhand.png` (shown when user switches tabs)
-- **Important:** `favhand.png` must be a **1:1 square** image. Browsers force-crop rectangular images in tab icons, causing clipping.
 
----
-
-## Design Notes
-
-- **Light cyan theme** with section-specific pastel backgrounds (mint, lavender, peach, sky blue, slate, rose)
-- **Glassmorphism** navbar with `backdrop-filter: blur(12px)`
-- **3-column footer** with rounded cards, hover lift effects, and gradient accents
-- **Deep teal footer bar** (`rgba(10, 45, 42, 0.96)`) with cyan accent text
-- Fully responsive with breakpoints at 991px, 768px, 600px, and 450px
-
----
-
-## Contact
-
-- **Email**: [sadikaljarif05@gmail.com](mailto:sadikaljarif05@gmail.com)
-- **LinkedIn**: [linkedin.com/in/sadikaljarif](https://www.linkedin.com/in/sadikaljarif/)
-- **GitHub**: [github.com/jarif87](https://github.com/jarif87)
-- **X**: [x.com/jarif84112354](https://x.com/jarif84112354)-
-
----
-
-##### **Architected by Sadik Al Jarif** · Systems that think. Networks that endure.
+### Contact form
+The contact form uses the EmailJS service, template, and public key already configured in the original portfolio. It sends through the EmailJS `send-form` endpoint using native browser `fetch`, so no EmailJS JavaScript SDK is required. If the service rejects a message, the form shows a direct-email fallback. Test an actual submission after deployment; local syntax checks cannot verify the external EmailJS account/template configuration.

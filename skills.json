@@ -54,185 +54,64 @@
     ]
   },
   {
-    "category": "Cybersecurity",
-    "description": "Tools, techniques & attack frameworks",
+    "category": "Agentic AI",
+    "description": "Frameworks & tools for building AI agents",
     "skills": [
       {
-        "name": "Nmap",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "nmap",
+        "name": "LangGraph",
+        "icon": "https://img.icons8.com/color/48/000000/langchain.png",
+        "color": "#3498DB",
+        "logo": "langchain",
         "profile_url": "https://github.com/jarif87",
-        "details": "Network discovery & security auditing"
+        "details": "Graph-based LLM agent framework"
       },
       {
-        "name": "Metasploit",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "metasploit",
+        "name": "CrewAI",
+        "icon": "https://img.icons8.com/color/48/000000/ai.png",
+        "color": "#E74C3C",
+        "logo": "openai",
         "profile_url": "https://github.com/jarif87",
-        "details": "Penetration testing framework"
+        "details": "Multi-agent collaboration framework"
       },
       {
-        "name": "Burp Suite",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "burpsuite",
+        "name": "AutoGen",
+        "icon": "https://img.icons8.com/color/48/000000/ai.png",
+        "color": "#9B59B6",
+        "logo": "openai",
         "profile_url": "https://github.com/jarif87",
-        "details": "Web application security testing platform"
+        "details": "Microsoft multi-agent AI framework"
       },
       {
-        "name": "Wireshark",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#1679A7",
-        "logo": "wireshark",
+        "name": "OpenAI Agents SDK",
+        "icon": "https://img.icons8.com/color/48/000000/ai.png",
+        "color": "#10A37F",
+        "logo": "openai",
         "profile_url": "https://github.com/jarif87",
-        "details": "Network protocol analyzer"
+        "details": "OpenAI SDK for building AI agents"
       },
       {
-        "name": "Nessus",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#D85A30",
-        "logo": "tenable",
+        "name": "MCP",
+        "icon": "https://img.icons8.com/color/48/000000/api.png",
+        "color": "#FF6B6B",
+        "logo": "anthropic",
         "profile_url": "https://github.com/jarif87",
-        "details": "Vulnerability scanning & assessment"
+        "details": "Model Context Protocol for agent tools"
       },
       {
-        "name": "Hydra",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#D85A30",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Online password cracking tool"
-      },
-      {
-        "name": "Hashcat",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#BA7517",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Advanced password recovery & hash cracking"
-      },
-
-      {
-        "name": "Bettercap",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#1679A7",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Network attack & monitoring framework"
-      },
-      {
-        "name": "Ettercap",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#1679A7",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Man-in-the-middle attack suite"
-      },
-      {
-        "name": "Dirb",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Web content scanner for hidden directories"
-      },
-      {
-        "name": "WhatWeb",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Web application fingerprinting tool"
-      },
-      {
-        "name": "Scapy",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#1679A7",
+        "name": "LlamaIndex",
+        "icon": "https://img.icons8.com/color/48/000000/llama.png",
+        "color": "#7B68EE",
         "logo": "python",
         "profile_url": "https://github.com/jarif87",
-        "details": "Python-based packet manipulation tool"
+        "details": "Data framework for LLM applications"
       },
       {
-        "name": "Kali Linux",
-        "icon": "https://img.icons8.com/color/48/000000/linux.png",
-        "color": "#557C94",
-        "logo": "kalilinux",
+        "name": "LoRA",
+        "icon": "https://img.icons8.com/color/48/000000/ai.png",
+        "color": "#2ECC71",
+        "logo": "huggingface",
         "profile_url": "https://github.com/jarif87",
-        "details": "Penetration testing Linux distribution"
-      },
-      {
-        "name": "SQL Injection",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Web application attack technique"
-      },
-      {
-        "name": "XSS",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Cross-Site Scripting (Reflected & Stored)"
-      },
-      {
-        "name": "CSRF",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Cross-Site Request Forgery attacks"
-      },
-      {
-        "name": "Command Injection",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#E24B4A",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "OS command injection via vulnerable inputs"
-      },
-      {
-        "name": "LFI / RFI",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#D85A30",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Local & Remote File Inclusion vulnerabilities"
-      },
-      {
-        "name": "XXE",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#D85A30",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "XML External Entity injection attacks"
-      },
-      {
-        "name": "MITM",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#1679A7",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Man-in-the-Middle attack techniques"
-      },
-      {
-        "name": "Privilege Escalation",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#D85A30",
-        "logo": "kalilinux",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Gaining elevated system access"
-      },
-      {
-        "name": "Threat Modeling",
-        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
-        "color": "#BA7517",
-        "logo": "owasp",
-        "profile_url": "https://github.com/jarif87",
-        "details": "Identifying & prioritizing security threats"
+        "details": "Low-Rank Adaptation for fine-tuning LLMs"
       }
     ]
   },
@@ -402,70 +281,188 @@
       }
     ]
   },
-
   {
-    "category": "Agentic AI",
-    "description": "Frameworks & tools for building AI agents",
+    "category": "Cybersecurity",
+    "description": "Tools, techniques & attack frameworks",
     "skills": [
       {
-        "name": "LangGraph",
-        "icon": "https://img.icons8.com/color/48/000000/langchain.png",
-        "color": "#3498DB",
-        "logo": "langchain",
+        "name": "Nmap",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "nmap",
         "profile_url": "https://github.com/jarif87",
-        "details": "Graph-based LLM agent framework"
+        "details": "Network discovery & security auditing"
       },
       {
-        "name": "CrewAI",
-        "icon": "https://img.icons8.com/color/48/000000/ai.png",
-        "color": "#E74C3C",
-        "logo": "openai",
+        "name": "Metasploit",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "metasploit",
         "profile_url": "https://github.com/jarif87",
-        "details": "Multi-agent collaboration framework"
+        "details": "Penetration testing framework"
       },
       {
-        "name": "AutoGen",
-        "icon": "https://img.icons8.com/color/48/000000/ai.png",
-        "color": "#9B59B6",
-        "logo": "openai",
+        "name": "Burp Suite",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "burpsuite",
         "profile_url": "https://github.com/jarif87",
-        "details": "Microsoft multi-agent AI framework"
+        "details": "Web application security testing platform"
       },
       {
-        "name": "OpenAI Agents SDK",
-        "icon": "https://img.icons8.com/color/48/000000/ai.png",
-        "color": "#10A37F",
-        "logo": "openai",
+        "name": "Wireshark",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#1679A7",
+        "logo": "wireshark",
         "profile_url": "https://github.com/jarif87",
-        "details": "OpenAI SDK for building AI agents"
+        "details": "Network protocol analyzer"
       },
       {
-        "name": "MCP",
-        "icon": "https://img.icons8.com/color/48/000000/api.png",
-        "color": "#FF6B6B",
-        "logo": "anthropic",
+        "name": "Nessus",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#D85A30",
+        "logo": "tenable",
         "profile_url": "https://github.com/jarif87",
-        "details": "Model Context Protocol for agent tools"
+        "details": "Vulnerability scanning & assessment"
       },
       {
-        "name": "LlamaIndex",
-        "icon": "https://img.icons8.com/color/48/000000/llama.png",
-        "color": "#7B68EE",
+        "name": "Hydra",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#D85A30",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Online password cracking tool"
+      },
+      {
+        "name": "Hashcat",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#BA7517",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Advanced password recovery & hash cracking"
+      },
+      {
+        "name": "Bettercap",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#1679A7",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Network attack & monitoring framework"
+      },
+      {
+        "name": "Ettercap",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#1679A7",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Man-in-the-middle attack suite"
+      },
+      {
+        "name": "Dirb",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Web content scanner for hidden directories"
+      },
+      {
+        "name": "WhatWeb",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Web application fingerprinting tool"
+      },
+      {
+        "name": "Scapy",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#1679A7",
         "logo": "python",
         "profile_url": "https://github.com/jarif87",
-        "details": "Data framework for LLM applications"
+        "details": "Python-based packet manipulation tool"
       },
       {
-        "name": "LoRA",
-        "icon": "https://img.icons8.com/color/48/000000/ai.png",
-        "color": "#2ECC71",
-        "logo": "huggingface",
+        "name": "Kali Linux",
+        "icon": "https://img.icons8.com/color/48/000000/linux.png",
+        "color": "#557C94",
+        "logo": "kalilinux",
         "profile_url": "https://github.com/jarif87",
-        "details": "Low-Rank Adaptation for fine-tuning LLMs"
+        "details": "Penetration testing Linux distribution"
+      },
+      {
+        "name": "SQL Injection",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Web application attack technique"
+      },
+      {
+        "name": "XSS",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Cross-Site Scripting (Reflected & Stored)"
+      },
+      {
+        "name": "CSRF",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Cross-Site Request Forgery attacks"
+      },
+      {
+        "name": "Command Injection",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#E24B4A",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "OS command injection via vulnerable inputs"
+      },
+      {
+        "name": "LFI / RFI",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#D85A30",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Local & Remote File Inclusion vulnerabilities"
+      },
+      {
+        "name": "XXE",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#D85A30",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "XML External Entity injection attacks"
+      },
+      {
+        "name": "MITM",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#1679A7",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Man-in-the-Middle attack techniques"
+      },
+      {
+        "name": "Privilege Escalation",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#D85A30",
+        "logo": "kalilinux",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Gaining elevated system access"
+      },
+      {
+        "name": "Threat Modeling",
+        "icon": "https://img.icons8.com/color/48/000000/security-checked.png",
+        "color": "#BA7517",
+        "logo": "owasp",
+        "profile_url": "https://github.com/jarif87",
+        "details": "Identifying & prioritizing security threats"
       }
     ]
   },
-
   {
     "category": "Data & Visualization",
     "description": "Analysis, databases & visual tools",
@@ -620,7 +617,6 @@
         "profile_url": "https://github.com/jarif87",
         "details": "Automated data workflows"
       },
-
       {
         "name": "ML Monitoring",
         "icon": "https://img.icons8.com/color/48/000000/ml-monitoring.png",
