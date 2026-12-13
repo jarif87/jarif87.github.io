@@ -461,29 +461,40 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   .brand-copy small { display: none; }
 }
 
-/* Justified body copy: every full line runs edge to edge of its card (last line stays left). */
-.about-summary p, .expertise-card p, .experience-copy, .timeline-description,
-.project-card__description, .hero-lead, .section-intro, .route-lead,
-.contact-copy > p:not(.eyebrow), .footer-brand-block > p, .education-content p,
-.route-cta p:not(.eyebrow), .skill-category__description {
-  text-align: justify; text-align-last: left; text-justify: inter-word;
-  -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word;
-}
-.about-summary p, .hero-lead, .section-intro { max-width: none; }
-.about-summary p { width: 100%; }
-
-@media (max-width: 600px) { .footer-status { white-space: normal; height: auto; min-height: var(--badge-h); padding-block: 8px; line-height: 1.4; } }
-
-/* ABSOLUTE LINES: balance the line breaks so every line has nearly the same natural length,
-   then justify all lines (including the last) so each one spans the full card width. */
-.about-summary p, .expertise-card p, .experience-copy, .timeline-description,
-.project-card__description, .education-content p, .skill-category__description {
-  text-wrap: balance;
-  text-align: justify;
-  text-align-last: justify;
-  text-justify: inter-word;
+/* ---------- text alignment (final) ----------
+   Even, edge-to-edge lines only where a paragraph has 3+ lines in a narrow card.
+   Short or wide text stays left-aligned so word gaps never open up. */
+.about-summary p, .expertise-card p {
+  text-wrap: balance; text-align: justify; text-align-last: justify; text-justify: inter-word;
   -webkit-hyphens: manual; hyphens: manual;
-  word-spacing: normal;
 }
-/* one-line descriptions must not be stretched across the whole card */
-.skill-category__description { text-align: left; text-align-last: left; }
+.project-card__description {
+  text-align: justify; text-align-last: left; text-justify: inter-word;
+  -webkit-hyphens: auto; hyphens: auto;
+}
+.timeline-description, .experience-copy, .education-content p, .hero-lead, .section-intro, .route-lead,
+.contact-copy > p:not(.eyebrow), .footer-cta > p, .route-cta p:not(.eyebrow), .skill-category__description {
+  text-align: left; text-align-last: left; -webkit-hyphens: none; hyphens: none;
+}
+
+/* ---------- experience timeline: clean three-part rows ---------- */
+.timeline-card {
+  grid-template-columns: 150px minmax(230px, 0.8fr) minmax(0, 1.2fr);
+  gap: 0 32px; min-height: 124px; padding: 26px 32px;
+}
+.timeline-main { min-width: 0; }
+.timeline-main h2 { overflow: visible; white-space: normal; text-overflow: clip; }
+.timeline-description {
+  align-self: stretch; display: flex; align-items: center;
+  padding-left: 32px; border-left: 2px solid var(--outline-color);
+  font-size: 15px; line-height: 1.7;
+}
+
+/* ---------- education ---------- */
+.education-card { grid-template-columns: 112px minmax(0, 1fr) auto; gap: 32px; }
+.education-content p { max-width: 560px; margin: 8px 0 18px; font-size: 15px; }
+
+@media (max-width: 900px) {
+  .timeline-card { grid-template-columns: 1fr; gap: 14px; min-height: 0; }
+  .timeline-description { padding: 14px 0 0; border-left: 0; border-top: 2px solid var(--outline-color); }
+}
