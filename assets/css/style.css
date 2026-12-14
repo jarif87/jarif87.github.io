@@ -462,17 +462,12 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 }
 
 /* ---------- text alignment (final) ----------
-   Even, edge-to-edge lines only where a paragraph has 3+ lines in a narrow card.
-   Short or wide text stays left-aligned so word gaps never open up. */
-.about-summary p, .expertise-card p {
-  text-wrap: balance; text-align: justify; text-align-last: justify; text-justify: inter-word;
-  -webkit-hyphens: manual; hyphens: manual;
-}
-.project-card__description {
+   Card and timeline copy is justified (last line stays left) with hyphenation to keep word gaps small. */
+.about-summary p, .expertise-card p, .project-card__description, .timeline-description, .experience-copy {
   text-align: justify; text-align-last: left; text-justify: inter-word;
   -webkit-hyphens: auto; hyphens: auto;
 }
-.timeline-description, .experience-copy, .education-content p, .hero-lead, .section-intro, .route-lead,
+.education-content p, .hero-lead, .section-intro, .route-lead,
 .contact-copy > p:not(.eyebrow), .footer-cta > p, .route-cta p:not(.eyebrow), .skill-category__description {
   text-align: left; text-align-last: left; -webkit-hyphens: none; hyphens: none;
 }

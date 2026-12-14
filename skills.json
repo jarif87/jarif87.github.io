@@ -144,6 +144,14 @@
         "details": "Deep learning framework"
       },
       {
+        "name": "JAX",
+        "icon": "https://img.icons8.com/ios-filled/48/000000/code.png",
+        "color": "#5C6BC0",
+        "logo": "jax",
+        "profile_url": "https://docs.jax.dev/",
+        "details": "High-performance numerical computing and ML research"
+      },
+      {
         "name": "FastAI",
         "icon": "https://img.icons8.com/ios-filled/48/000000/fastai.png",
         "color": "#005B99",
